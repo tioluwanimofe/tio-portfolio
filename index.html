@@ -1,16 +1,106 @@
-<!DOCTYPE html><html lang="en"><head>
-		<meta charset="UTF-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<link rel="icon" href="/favicon.ico">
-		<link rel="preconnect" href="https://fonts.googleapis.com">
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-		<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Poppins:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&amp;family=Archivo:wght@400;600;800;900&amp;family=Share+Tech+Mono&amp;display=swap" rel="stylesheet">
-		<title>Tio Adesanya — Portfolio</title>
-		<script type="module" crossorigin="" src="/assets/index-_MDSei62.js"></script>
-		<link rel="stylesheet" crossorigin="" href="/assets/index-DaHQUvPQ.css">
-	</head>
-	<body>
-		<div id="root"></div>
-	
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tio Adesanya | Portfolio</title>
+<meta name="description" content="Tio Adesanya is an electrical and computer engineer studying applied AI in Nashville. See the apps he has built and how he got here.">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="lava" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <p class="name">Tio Adesanya</p>
+    <h1>What should we build, and who will it help?</h1>
+    <p class="lead">I ask those two questions before I start anything. I'm an electrical and computer engineer studying applied AI at Lipscomb University in Nashville.</p>
+    <p class="links"><a href="#projects">See my projects</a><a href="#journey">See how I got here</a></p>
+  </div>
+</header>
 
-</body></html>
+<main class="wrap">
+  <section id="projects">
+    <h2>Three apps you can use today</h2>
+
+    <article class="feature peach">
+      <div>
+        <h3>Nashville Campus Radar</h3>
+        <p>After I graduated and moved out, I had a hard time finding free or affordable food. There was always food somewhere. I just didn't know where to look. Campus Radar checks campus calendars and shows students what's coming up and where there's food.</p>
+        <p class="links"><a href="https://nashville-campus-radar.netlify.app">Open Campus Radar</a></p>
+      </div>
+      <figure><img src="img/radar.webp" width="640" height="1280" alt="Campus Radar on a phone, listing the day's free meals with a time and a place for each"><figcaption>Shown with sample events</figcaption></figure>
+    </article>
+
+    <article class="feature butter">
+      <div>
+        <h3>Food for Budget</h3>
+        <p>When I came to America from Nigeria, I never knew what to order, and I was always doing the math on what I could afford. Now I type in my budget, pick a nutrition goal, and it finds the best fast-food meal. It even gives me the words to say at the counter.</p>
+        <p class="links"><a href="https://food-for-budget.vercel.app/">Open Food for Budget</a><a href="https://github.com/tioluwanimofe/Food-For-Budget">See the code</a></p>
+      </div>
+      <figure><img src="img/food.webp" width="640" height="1280" loading="lazy" alt="Food for Budget on a phone, showing a Taco Bell order for $9.44 with 69 grams of protein"><figcaption>A $10 order, tax included</figcaption></figure>
+    </article>
+
+    <article class="feature lilac">
+      <div>
+        <h3>Brightest Planner</h3>
+        <p>A friend asked me for one place to keep her classes and her plans. I built it, and it grew to hold notes, a schedule and a diary. She and other friends have accounts on it today.</p>
+        <p class="links"><a href="https://brightestplanner.netlify.app">Open Brightest Planner</a></p>
+      </div>
+      <figure><img src="img/planner.webp" width="640" height="1280" loading="lazy" alt="Brightest Planner on a phone, showing a week of classes, work and meals"><figcaption>Shown with a sample week</figcaption></figure>
+    </article>
+  </section>
+
+  <section>
+    <h2>Two more from this year</h2>
+    <div class="pair">
+      <article class="rose">
+        <img src="img/still.webp" width="640" height="1280" loading="lazy" alt="Still Waters on a phone, asking what you are feeling, on a soft pastel background">
+        <h3>Still Waters</h3>
+        <p>A quiet, glowing diary for the heart. You can write, breathe, or spin a wheel of good emotions. What you write stays on your own device.</p>
+        <p class="links"><a href="https://github.com/tioluwanimofe/still-waters">See the code</a></p>
+      </article>
+      <article class="sage">
+        <img src="img/event.webp" width="640" height="1280" loading="lazy" alt="Event Companion on a phone, asking the guest to scan the event's QR code">
+        <h3>Event Companion</h3>
+        <p>An app for people at a conference: check in, find booths and keep your notes. The event should remember you, even if your phone dies halfway through the day.</p>
+        <p class="links"><a href="https://tioluwanimofe.github.io/event-companion/">Try the prototype</a><a href="https://github.com/tioluwanimofe/event-companion">See the code</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="journey">
+    <h2>Five years of building</h2>
+    <p class="intro">These are the dates each project first reached my GitHub. The newest are at the bottom.</p>
+    <ol class="time">
+      <li><time datetime="2021-12">December 2021</time><h3><a href="https://github.com/tioluwanimofe/Wallpaper-design">A moving wallpaper</a></h3><p>Drifting particles on a web page. It's the oldest thing I still have up.</p></li>
+      <li><time datetime="2022-01">January 2022</time><h3><a href="https://github.com/tioluwanimofe/Virtual-Assistant-Bot">A voice assistant</a></h3><p>Written in Python. It told the time, looked people up on Wikipedia, and woke up when you said "Mofe" or "muffin".</p></li>
+      <li><time datetime="2022-03">March 2022</time><h3><a href="https://github.com/tioluwanimofe/PinPong">Ping-pong, with cheat codes</a></h3><p>A two-player game. The cheat codes use my name.</p></li>
+      <li><time datetime="2023-01">January 2023</time><h3><a href="https://github.com/tioluwanimofe/Robot">A pick-and-place robot</a></h3><p>A remote-controlled robot that picks up and stacks blocks, built with a classmate for a Trevecca design competition.</p></li>
+      <li><time datetime="2024-04">April 2024</time><h3><a href="https://github.com/tioluwanimofe/cpu_verilog">A 32-bit processor</a></h3><p>The working parts of a small computer chip, described in Verilog.</p></li>
+      <li><time datetime="2025-01">January 2025</time><h3><a href="https://github.com/tioluwanimofe/neocera-test-junior-project-2024_2025">Set-Gi-Box</a></h3><p>A team project: a test box with two matching circuit boards, for checking the parts of a very sensitive magnetic microscope.</p></li>
+      <li class="photo"><time datetime="2025-04">April 2025</time><h3><a href="https://github.com/tioluwanimofe/micro-controllers_finalproject">A four-instrument sound machine</a></h3><p>Bassoon, flute, guitar and trumpet from one small chip, built with a classmate.</p><img src="img/sound.webp" width="900" height="700" loading="lazy" alt="A purple microcontroller board wired to a breadboard with red, blue and yellow wires"></li>
+      <li><time datetime="2026">Fall 2026</time><h3><a href="#projects">Apps people can use</a></h3><p>Campus Radar, Food for Budget, Brightest Planner, Still Waters and Event Companion.</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Work and school</h2>
+    <dl>
+      <div><dt>Student Programmer &amp; Outreach Assistant</dt><dd>Lipscomb University, Cybersecurity Department<span>August 2026 to present, part-time</span></dd></div>
+      <div><dt>Engineering Intern</dt><dd>Hayward<span>August 2025 to May 2026, part-time</span></dd></div>
+      <div><dt>Electrical Engineering Intern</dt><dd>Climb Works<span>May to August 2025</span></dd></div>
+      <div><dt>Electrical Engineering Intern</dt><dd>Pro Charging Systems<span>Summer 2024</span></dd></div>
+      <div><dt>MS in Applied AI</dt><dd>Lipscomb University<span>Expected May 2028</span></dd></div>
+      <div><dt>BS in Electrical Engineering and BS in Computer Engineering</dt><dd>Trevecca Nazarene University, Cum Laude<span>May 2026</span></dd></div>
+    </dl>
+  </section>
+
+  <section class="why">
+    <h2>I want to use what I've been given to serve what matters.</h2>
+    <p>For me, that means people. If you're working on something that helps them, I'd love to hear about it.</p>
+    <p class="links"><a href="https://www.linkedin.com/in/tioluwanimofe-adesanya/">Message me on LinkedIn</a><a href="https://github.com/tioluwanimofe">See everything on GitHub</a></p>
+  </section>
+</main>
+</body>
+</html>
