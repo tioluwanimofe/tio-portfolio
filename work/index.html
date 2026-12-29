@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What I build | Tio Adesanya</title>
+<meta name="description" content="Simple, thoughtful websites and tools by Tio Adesanya, an electrical and computer engineer in Nashville.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#12131a; --card:#1b1d27; --ink:#f4f1ea; --soft:#b9b6c0; --line:#2e313f;
+    --glow:linear-gradient(90deg,#ff5f6d,#ffb84d,#5be49b,#4db8ff,#b07cff); }
+  * { box-sizing:border-box; margin:0 }
+  body { background:var(--bg); color:var(--ink); font:400 1.0625rem/1.65 Inter,system-ui,sans-serif }
+  main, footer { max-width:46rem; margin:0 auto; padding:0 1.5rem }
+  main { padding-top:clamp(3rem,10vw,6rem) }
+  h1, h2, h3 { font-family:Fraunces,Georgia,serif; font-weight:600; line-height:1.15; text-wrap:balance }
+  h1 { font-size:clamp(2.1rem,7vw,3.4rem) }
+  h2 { font-size:1.6rem; margin:4rem 0 1.25rem }
+  h3 { font-size:1.35rem }
+  .bar { height:4px; width:7rem; border-radius:4px; background:var(--glow); box-shadow:0 0 22px #b07cff88; margin:1.75rem 0 }
+  p { color:var(--soft); max-width:62ch }
+  .lead { font-size:1.2rem; color:var(--ink) }
+  .project { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:1.5rem; margin-bottom:1rem }
+  .project p { margin:.6rem 0 1rem }
+  a { color:var(--ink); text-underline-offset:.25em; text-decoration-color:#4db8ff }
+  a:hover { text-decoration-thickness:2px }
+  a:focus-visible { outline:3px solid #4db8ff; outline-offset:4px; border-radius:4px }
+  .links { display:flex; flex-wrap:wrap; gap:1.5rem; margin-top:1.25rem }
+  footer { padding-top:4rem; padding-bottom:3rem }
+</style>
+</head>
+<body>
+<main>
+  <h1>I build simple, thoughtful websites and tools for small businesses, churches and student groups in Nashville.</h1>
+  <div class="bar"></div>
+  <p class="lead">I'm Tio, an electrical and computer engineer studying applied AI at Lipscomb. Everything here started with a real problem that I had, or someone I know had.</p>
+
+  <h2>Why I do this</h2>
+  <p class="lead">I want to use what I've been given to serve what matters.</p>
+  <p style="margin-top:.75rem">For me, that means people. Before I build anything, I ask two questions: what should we build, and who will it help?</p>
+
+  <h2>Things you can try</h2>
+  <article class="project">
+    <h3>Nashville Campus Radar</h3>
+    <p>After I graduated and moved out, I had a hard time finding free or affordable food. There was always food somewhere. I just didn't know where to look. Campus Radar checks campus calendars and shows students what's coming up and where there's food.</p>
+    <a href="https://nashville-campus-radar.netlify.app">Open Campus Radar</a>
+  </article>
+  <article class="project">
+    <h3>Food for Budget</h3>
+    <p>When I came to America from Nigeria, I never knew what to order, and I was always doing the math on what I could afford. Now I type in my budget, pick a nutrition goal, and it finds the best fast-food meal.</p>
+    <a href="https://food-for-budget.vercel.app/">Open Food for Budget</a>
+  </article>
+  <article class="project">
+    <h3>Brightest Planner</h3>
+    <p>A friend asked me for one place to keep her classes and her plans. I built it, and it grew to hold notes, a schedule and a diary. She and other friends have accounts on it today.</p>
+    <a href="https://brightestplanner.netlify.app">Open Brightest Planner</a>
+  </article>
+
+  <h2>Have a problem worth solving?</h2>
+  <p>Tell me about it. I'd love to hear what you're working on.</p>
+  <div class="links">
+    <a href="https://www.linkedin.com/in/tioluwanimofe-adesanya/">Message me on LinkedIn</a>
+    <a href="https://github.com/tioluwanimofe">See my code on GitHub</a>
+  </div>
+</main>
+<footer><a href="/">Back to my portfolio</a></footer>
+</body>
+</html>
