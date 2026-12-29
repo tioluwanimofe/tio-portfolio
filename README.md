@@ -4,7 +4,7 @@
 
 ![Terminal view of the portfolio](docs/screenshot.png)
 
-A single-page portfolio for **Tio Adesanya**, Electrical & Embedded Systems Engineer, that can be shown in six different designs. A "Switch View" control flips between them, and a gallery lets visitors pick one (or a random one).
+A single-page portfolio for **Tio Adesanya**, Electrical & Computer Engineer, that can be shown in six different designs. A "Switch View" control flips between them, and a gallery lets visitors pick one (or a random one).
 
 ## The six views
 
@@ -20,10 +20,14 @@ A single-page portfolio for **Tio Adesanya**, Electrical & Embedded Systems Engi
 ## What's on the site
 
 - **About**: dual B.S. in Electrical and Computer Engineering, Trevecca Nazarene University (May 2026), plus a toolkit of C++, Python, Verilog, Dart, KiCAD, PIC18F47Q84 and SolidWorks.
-- **Experience**: Climb Works Design (Junior Electrical Engineer) and Hayward Pool Products (Embedded Systems Engineer, part-time).
-- **Projects**: 32-bit CPU in Verilog, Set-Gi-Box, Shaker Table, Embedded Voice Recorder, Arduino Robot, Microcontrollers Final, NeoceRA junior design, Virtual Assistant Bot.
+- **Experience**: Lipscomb University Cybersecurity Department (Student Programmer & Outreach Assistant, part-time), Hayward Pool Products (Engineering Intern, part-time), Climb Works Design and Pro Charging Systems (Electrical Engineering Intern).
+- **Projects**: Nashville Campus Radar, Food for Budget, Brightest Planner, Still Waters, Event Companion, and earlier hardware and software back to 2022.
 - **Live sites**: [tiosanya.netlify.app](https://tiosanya.netlify.app/) and [tio-ai-port.netlify.app](https://tio-ai-port.netlify.app/).
 - **Contact**: [GitHub](https://github.com/tioluwanimofe), [LinkedIn](https://linkedin.com/in/tioluwanimofe-adesanya), [Twitter](https://twitter.com/Mofe_Sanya), email.
+
+## Changing the words
+
+Edit the text at the top of `words.js`: short texts, jobs, projects and the Showcase cards. It swaps the words in as each design loads, so all six designs stay as they are.
 
 ## About this repo
 
