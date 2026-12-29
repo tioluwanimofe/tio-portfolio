@@ -3,41 +3,61 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>What I build | Tio Adesanya</title>
 <meta name="description" content="Simple, thoughtful websites and tools by Tio Adesanya, an electrical and computer engineer in Nashville.">
 <link rel="icon" href="/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#12131a; --card:#1b1d27; --ink:#f4f1ea; --soft:#b9b6c0; --line:#2e313f;
-    --glow:linear-gradient(90deg,#ff5f6d,#ffb84d,#5be49b,#4db8ff,#b07cff); }
+  :root { --bg:#fff8ec; --card:#fffdf8; --ink:#3b2a2a; --soft:#6b5552; --line:#f0dfcb; --coral:#c2482f; }
   * { box-sizing:border-box; margin:0 }
-  body { background:var(--bg); color:var(--ink); font:400 1.0625rem/1.65 Inter,system-ui,sans-serif }
-  main, footer { max-width:46rem; margin:0 auto; padding:0 1.5rem }
-  main { padding-top:clamp(3rem,10vw,6rem) }
-  h1, h2, h3 { font-family:Fraunces,Georgia,serif; font-weight:600; line-height:1.15; text-wrap:balance }
-  h1 { font-size:clamp(2.1rem,7vw,3.4rem) }
-  h2 { font-size:1.6rem; margin:4rem 0 1.25rem }
-  h3 { font-size:1.35rem }
-  .bar { height:4px; width:7rem; border-radius:4px; background:var(--glow); box-shadow:0 0 22px #b07cff88; margin:1.75rem 0 }
-  p { color:var(--soft); max-width:62ch }
+  body { background:var(--bg); color:var(--ink); font:400 1.0625rem/1.65 "DM Sans",system-ui,sans-serif; overflow-x:hidden }
+  .hero { position:relative; overflow:hidden; border-radius:0 0 2.5rem 2.5rem; background:#ffeeda; isolation:isolate }
+  .inner, main, footer { max-width:48rem; margin:0 auto; padding:0 1.5rem }
+  .hero .inner { padding-top:clamp(4rem,12vw,7rem); padding-bottom:clamp(4rem,12vw,7rem) }
+  /* Lava lamp: soft blobs that merge and drift behind the headline */
+  .lava { position:absolute; inset:0; z-index:-1; filter:blur(34px) saturate(1.15) }
+  .lava i { position:absolute; border-radius:50%; animation:rise 16s ease-in-out infinite alternate }
+  .lava i:nth-child(1) { width:17rem; height:17rem; right:-4rem; top:-3rem; background:#ffb199 }
+  .lava i:nth-child(2) { width:13rem; height:15rem; right:7rem; bottom:-6rem; background:#ffd58a; animation-duration:20s; animation-delay:-6s }
+  .lava i:nth-child(3) { width:12rem; height:12rem; left:-4rem; bottom:-4rem; background:#f9bfd3; animation-duration:18s; animation-delay:-11s }
+  .lava i:nth-child(4) { width:9rem; height:11rem; left:38%; top:-5rem; background:#d9c8f5; animation-duration:23s; animation-delay:-3s }
+  @keyframes rise {
+    0% { transform:translate(0,0) scale(1); border-radius:50% }
+    50% { transform:translate(-1.5rem,3.5rem) scale(1.18,.92); border-radius:58% 42% 55% 45% }
+    100% { transform:translate(2rem,-2.5rem) scale(.92,1.15); border-radius:44% 56% 42% 58% }
+  }
+  @media (prefers-reduced-motion:reduce) { .lava i { animation:none } }
+  h1, h2, h3 { font-family:"Bricolage Grotesque",system-ui,sans-serif; font-weight:700; line-height:1.12; letter-spacing:-.02em; text-wrap:balance }
+  h1 { font-size:clamp(2.1rem,7vw,3.5rem) }
+  h2 { font-size:1.75rem; margin:3.75rem 0 1rem }
+  h3 { font-size:1.4rem }
+  p { color:var(--soft); max-width:60ch }
   .lead { font-size:1.2rem; color:var(--ink) }
-  .project { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:1.5rem; margin-bottom:1rem }
-  .project p { margin:.6rem 0 1rem }
-  a { color:var(--ink); text-underline-offset:.25em; text-decoration-color:#4db8ff }
-  a:hover { text-decoration-thickness:2px }
-  a:focus-visible { outline:3px solid #4db8ff; outline-offset:4px; border-radius:4px }
+  .hero .lead { margin-top:1.5rem }
+  .project { border-radius:1.75rem; padding:1.75rem; margin-bottom:1rem }
+  .project:nth-of-type(1) { background:#ffe1d4 }
+  .project:nth-of-type(2) { background:#ffedc2 }
+  .project:nth-of-type(3) { background:#eae0fb }
+  .project p { margin:.6rem 0 1.1rem; color:#594442 }
+  a { color:var(--ink); font-weight:600; text-underline-offset:.28em; text-decoration-thickness:2px; text-decoration-color:var(--coral) }
+  a:hover { color:var(--coral) }
+  a:focus-visible { outline:3px solid var(--coral); outline-offset:4px; border-radius:6px }
   .links { display:flex; flex-wrap:wrap; gap:1.5rem; margin-top:1.25rem }
-  footer { padding-top:4rem; padding-bottom:3rem }
+  footer { padding-top:3.5rem; padding-bottom:3rem }
 </style>
 </head>
 <body>
-<main>
+<header class="hero">
+  <div class="lava" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="inner">
   <h1>I build simple, thoughtful websites and tools for small businesses, churches and student groups in Nashville.</h1>
-  <div class="bar"></div>
   <p class="lead">I'm Tio, an electrical and computer engineer studying applied AI at Lipscomb. Everything here started with a real problem that I had, or someone I know had.</p>
-
+  </div>
+</header>
+<main>
   <h2>Why I do this</h2>
   <p class="lead">I want to use what I've been given to serve what matters.</p>
   <p style="margin-top:.75rem">For me, that means people. Before I build anything, I ask two questions: what should we build, and who will it help?</p>
